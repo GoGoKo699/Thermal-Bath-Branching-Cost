@@ -30,7 +30,7 @@ D_{\min}(\varepsilon)=
 
 The orders are for fixed system spectrum and fixed inverse temperature as accuracy increases. No commensurability of the gaps is required. The lower bound permits every finite bath spectrum, multiplicity and energy-preserving unitary.
 
-In the [equal-gap case](science/equal-gap-frontier.md), put $`b=e^{-\beta\Delta}`$ and $`q=kb`$. For dimension $`D\geq k+1`$, write $`D=(k^{L+1}-1)/(k-1)+h`$ with $`0\leq h<k^{L+1}`$. The exact optimal half-diamond error is
+In the [equal-gap case](science/equal-gap-frontier.md), put $`b=e^{-\beta\Delta}`$ and $`q=kb`$. For dimension $`D\geq k+1`$, write $`D=(k^{L+1}-1)/(k-1)+h`$ with $`0\leq h\lt k^{L+1}`$. The exact optimal half-diamond error is
 
 ```math
 \varepsilon_D=\frac{1}{q W_D}-\frac{1-q}{q},
@@ -43,7 +43,7 @@ For two equal excitations at $`\beta\Delta=\log 2`$, the critical formula reache
 
 1. Label bath energy eigenstates by finite words over the excitation labels. Give a word the sum of its letter energies.
 2. Keep every word with energy at most a chosen cutoff, including the empty word. Prepare its Gibbs state.
-3. Swap the joint states $`|i,w\rangle`$ and $`|0,iw\rangle`$ whenever the longer word exists. Leave unmatched states fixed and discard the bath.
+3. Swap the joint states $`|i,w\rangle`$ and $`|0,wi\rangle`$ whenever the longer word exists. Leave unmatched states fixed and discard the bath.
 
 Each swap commutes with total energy. The [construction](science/construction.md) evaluates the entire output channel, including reference correlations, and gives the exact error for a specified word bath. The [resource-law proof](science/resource-law.md) explains why counting the weighted tree boundary gives the polynomial and critical exponential scales. The exact equal-gap optimum also uses a balanced partial-sector exchange.
 

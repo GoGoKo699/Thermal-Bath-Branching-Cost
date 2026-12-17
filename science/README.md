@@ -1,0 +1,21 @@
+# Scientific account
+
+A finite Gibbs bath does not approximate all thermodynamically admissible channels at the same dimension cost. We study a common channel which cools every state in a multilevel excited sector to a unique ground state, while remaining Gibbs preserving through its prescribed action on ground input.
+
+For positive excitation gaps $`\Delta_i`$, $`k\ge2`$, the branching parameter $`s`$ satisfies $`\sum_i e^{-s\Delta_i}=1`$. At fixed inverse temperature $`\beta>s`$ and small half-diamond error $`\varepsilon`$, the minimum finite Gibbs-bath dimension obeys
+
+```math
+D_{\min}(\varepsilon)=\Theta(\varepsilon^{-s/(\beta-s)}).
+```
+
+At the positive critical inverse temperature $`\beta=s`$, instead $`\log D_{\min}(\varepsilon)=\Theta(1/\varepsilon)`$. The exact equal-gap half-diamond frontier holds for dimension caps at least $`k+1`$. These statements concern one deterministic energy-conserving interaction with an initially independent Gibbs bath, with every bath microstate charged.
+
+## Read in order
+
+1. [Model and target](model.md): precise channel, error criterion, temperature condition, and allowed resources.
+2. [Energy-shell capacity and forest converse](forest-converse.md): why every finite bath, including arbitrary spectra and coherent controls, obeys the weighted-input dimension obstruction.
+3. [Word-bath construction](construction.md): the resonant swaps and exact error including reference-entangled inputs.
+4. [Dimension and critical law](resource-law.md): matching general-gap orders derived from the boundary probabilities of finite branching trees.
+5. [Exact equal-gap frontier](equal-gap-frontier.md): balanced partial-sector swap, closed-form optimum and critical example.
+
+See [related work](../references/RELATED_WORK.md) for established qubit finite-bath bounds, thermal-operation bath restrictions and the distinction of the multilevel result from those antecedents. See [verification](../verification/README.md) for the finite, reproducible checks and their scope. The analytical proofs establish the arbitrary-spectrum and arbitrary-reference claims; finite checks do not substitute for those proofs.
