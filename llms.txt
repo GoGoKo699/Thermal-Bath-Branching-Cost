@@ -1,0 +1,27 @@
+# Thermal Bath Branching Cost
+
+> Sharp finite-Gibbs-bath Hilbert-space dimension law for a specified multilevel star cooling channel, including arbitrary positive excitation gaps.
+
+The authoritative model is one independent finite Gibbs bath, a deterministic energy-conserving joint unitary, and bath discard; the error is half the diamond norm. For k >= 2 and fixed positive excitation gaps Delta_i, s solves sum_i exp(-s Delta_i)=1. The minimum dimension is of order epsilon^(-s/(beta-s)) for beta>s, and exponential in 1/epsilon for beta=s. At equal gaps the exact finite-dimension optimum is given for D>=k+1. No free work/catalysts or gate/time optimality is claimed.
+
+## Start here
+
+- [Overview and results](README.md)
+- [Scientific route](science/README.md)
+- [Exact model](science/model.md)
+
+## Proof and method
+
+- [Why every finite bath obeys the converse](science/forest-converse.md): shell capacity, labelled forest and weighted boundary.
+- [How to realize the channel](science/construction.md): word bath, resonant permutation and half-diamond error with reference.
+- [Scaling and critical temperature](science/resource-law.md): Kraft equality and matching general-gap dimension law.
+- [Exact equal-gap optimum](science/equal-gap-frontier.md): finite partial-sector construction and examples.
+
+## Study and reproduce
+
+- [Learning overview](learning/README.md)
+- [Source bridge](learning/ANCHOR_BRIDGE.md)
+- [30 milestones](learning/MILESTONES.md)
+- [Verification commands and boundaries](verification/README.md)
+- [Closest work and attribution](references/RELATED_WORK.md)
+- [Bibliography](references/references.bib)

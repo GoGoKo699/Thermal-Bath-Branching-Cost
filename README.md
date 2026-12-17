@@ -1,0 +1,70 @@
+# Thermal Bath Branching Cost
+
+**How large must a finite thermal reservoir be to cool an entire multilevel excited subspace with one energy-conserving device?** A reservoir must accommodate every distinguishable excitation while obeying exact energy conservation. The optimal microscopic dimension cost changes from polynomial to exponential in inverse accuracy at a positive critical temperature.
+
+## Main results
+
+Consider a system with one ground level and a fixed set of $`k\geq 2`$ excited levels of positive energy gaps $`\Delta_i`$ (including degeneracies). Take a finite, initially independent bath in its Gibbs state at inverse temperature $`\beta`$, one energy-preserving joint unitary, and discard the bath. The target channel sends the whole excited subspace to the ground state and redistributes a ground input with excitation probabilities $`b_i=e^{-\beta\Delta_i}`$. It destroys ground–excited and excited-sector coherence. The target exists when $`q=\sum_i b_i\leq1`$.
+
+Define the positive spectral branching exponent by
+
+```math
+\sum_{i=1}^k e^{-s\Delta_i}=1.
+```
+
+At fixed gaps, let the required bath dimension at half-diamond error $`\varepsilon`$ be $`D_{\min}(\varepsilon)`$. The [converse](science/forest-converse.md) and the [explicit construction](science/construction.md) give matching asymptotic laws:
+
+| Regime | Optimal bath-dimension scale |
+| --- | --- |
+| Ordinary qubit, positive inverse temperature | Logarithmic in inverse error |
+| Multilevel, below critical temperature | Polynomial in inverse error |
+| Multilevel, at critical temperature | Exponential in inverse error |
+
+```math
+D_{\min}(\varepsilon)=
+\begin{cases}
+\Theta\!\left(\varepsilon^{-s/(\beta-s)}\right), & \beta>s,\\
+\exp\!\left(\Theta(1/\varepsilon)\right), & \beta=s.
+\end{cases}
+```
+
+The orders are for fixed system spectrum and fixed inverse temperature as accuracy increases. No commensurability of the gaps is required. The lower bound permits every finite bath spectrum, multiplicity and energy-preserving unitary.
+
+In the [equal-gap case](science/equal-gap-frontier.md), put $`b=e^{-\beta\Delta}`$ and $`q=kb`$. For dimension $`D\geq k+1`$, write $`D=(k^{L+1}-1)/(k-1)+h`$ with $`0\leq h\lt k^{L+1}`$. The exact optimal half-diamond error is
+
+```math
+\varepsilon_D=\frac{1}{q W_D}-\frac{1-q}{q},
+\qquad W_D=\sum_{j=0}^{L}q^j+h b^{L+1}.
+```
+
+For two equal excitations at $`\beta\Delta=\log 2`$, the critical formula reaches one percent error only at bath dimension $`2^{100}-1`$. This is a dimension bound, not a claim about elapsed time or the physical number of particles.
+
+## Construct the bath
+
+1. Label bath energy eigenstates by finite words over the excitation labels. Give a word the sum of its letter energies.
+2. Keep every word with energy at most a chosen cutoff, including the empty word. Prepare its Gibbs state.
+3. Swap the joint states $`|i,w\rangle`$ and $`|0,wi\rangle`$ whenever the longer word exists. Leave unmatched states fixed and discard the bath.
+
+Each swap commutes with total energy. The [construction](science/construction.md) evaluates the entire output channel, including reference correlations, and gives the exact error for a specified word bath. The [resource-law proof](science/resource-law.md) explains why counting the weighted tree boundary gives the polynomial and critical exponential scales. The exact equal-gap optimum also uses a balanced partial-sector exchange.
+
+The setting supplies arbitrary energy-conserving control but charges the whole finite Gibbs bath. Free work batteries, nonthermal ancillas, catalysts, postselection and uncharged fresh baths are not included. No gate-count or time advantage is established.
+
+## Read the science
+
+- [Scientific overview](science/README.md): connected argument and result map.
+- [Model](science/model.md): channel, error, resource convention and feasibility.
+- [Forest converse](science/forest-converse.md): shell rank constraints for arbitrary baths.
+- [Construction](science/construction.md): word bath and complete-channel guarantee.
+- [Resource law](science/resource-law.md): arbitrary gaps, critical temperature and asymptotics.
+- [Exact equal-gap frontier](science/equal-gap-frontier.md): optimal finite-size error and examples.
+- [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib): qubit cooling, prior bath-degeneracy obstructions, inherited counting techniques and the surviving quantitative contribution.
+
+## Learn and reproduce
+
+- [Learning route](learning/README.md): one verified educational anchor, a bridge and 30 project-defined milestones.
+- [Reading guide](llms.txt): routes by scientific question.
+- [Verification](verification/README.md): commands, finite tests and their limits. The analytical proofs establish the uniform claims.
+
+## Purpose and contact
+
+This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
