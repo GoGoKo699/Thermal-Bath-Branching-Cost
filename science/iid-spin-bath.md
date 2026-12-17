@@ -1,6 +1,6 @@
 # Critical branching with an independent spin-half bath
 
-The arbitrary-bath theorem optimizes both the bath dimension and its spectrum. Fixing the microscopic architecture is a different resource problem, even at the same temperature and for the same target channel. This page specializes the [shell converse](forest-converse.md) to an independent spin-half reservoir and combines it with the [invariant construction in Noncommuting-Charge-Cooling](https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/1df2b5c9a490518fd4e5b3f4307d50bb139b0706/science/critical-spin-one.md).
+The arbitrary-bath theorem optimizes both the bath dimension and its spectrum. Fixing the microscopic architecture is a different resource problem, even at the same temperature and for the same target channel. This page specializes the [shell converse](forest-converse.md) to an independent spin-half reservoir and combines it with the [invariant construction in Noncommuting-Charge-Cooling](https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/70614f50f76ec8cc1b582ce183bec683a7d3180f/science/critical-spin-one.md).
 
 ## 1. A matched task and resource contract
 
@@ -18,7 +18,7 @@ Put $`q_* = r/(1+r)=r^2`$ (the probability of one bath excitation; not the gener
 
 ```math
 d_t=\binom nt,\qquad
-p_t=d_t\frac{r^t}{(1+r)^n}=\Pr[\operatorname{Bin}(n,q_*)=t].
+p_t=d_t\frac{r^t}{(1+r)^n}=\Pr[\mathrm{Bin}(n,q_*)=t].
 ```
 
 Set both sequences to zero outside zero through $`n`$. The total-energy shell $`t`$ has ground-slot rank $`d_t`$ and incoming excited rank $`d_{t-1}+d_{t-2}`$. The universal [shell converse](forest-converse.md), applied to the input mixture of the two excited labels with weights $`r,r^2`$, gives
@@ -47,7 +47,7 @@ This step is merely a rank-based lower bound on the full channel error; it canno
 
 ## 3. Matched leading error for the two conservation laws
 
-The companion [complete proof](https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/1df2b5c9a490518fd4e5b3f4307d50bb139b0706/science/critical-spin-one.md) establishes the upper bound
+The companion [complete proof](https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/70614f50f76ec8cc1b582ce183bec683a7d3180f/science/critical-spin-one.md) establishes the upper bound
 
 ```math
 B_n\le\varepsilon_Z(n)\le\varepsilon_{\mathrm{SU}(2)}(n)
@@ -106,7 +106,7 @@ The iid bath cannot choose a word-tree spectrum. The binomial rank profile is im
 
 ## 5. Finite checks and boundaries
 
-The [finite certificates](https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/1df2b5c9a490518fd4e5b3f4307d50bb139b0706/science/critical-spin-one-finite.md) show:
+The [finite certificates](https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/70614f50f76ec8cc1b582ce183bec683a7d3180f/science/critical-spin-one-finite.md) show:
 
 | Bath spins | Rank bound | Longitudinal optimal error | All-component optimal error |
 | ---: | ---: | ---: | ---: |

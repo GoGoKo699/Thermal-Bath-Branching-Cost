@@ -43,14 +43,14 @@ For two equal excitations at $`\beta\Delta=\log 2`$, the critical formula reache
 
 The optimized dimension law above allows bath spectrum design. For the same critical star channel with spin-one gaps one and two, impose instead an independent reservoir of unit-gap Gibbs spin halves, at $`r=e^{-\beta}=(\sqrt5-1)/2`$. The [joint result](science/iid-spin-bath.md) with [Noncommuting Charge Cooling](https://github.com/GoGoKo699/Noncommuting-Charge-Cooling) fixes the bath architecture and compares longitudinal-spin conservation with conservation of all spin components.
 
-Both optimal half-diamond errors obey $`\varepsilon_n=B_n+O(n^{-1})`$, where $`B_n=\max_t(p_t+r^2p_{t-1})`$ for binomial probabilities $`p_t=\Pr[\operatorname{Bin}(n,r^2)=t]`$. In particular,
+Both optimal half-diamond errors obey $`\varepsilon_n=B_n+O(n^{-1})`$, where $`B_n=\max_t(p_t+r^2p_{t-1})`$ for binomial probabilities $`p_t=\Pr[\mathrm{Bin}(n,r^2)=t]`$. In particular,
 
 ```math
 \log D_{\mathrm{iid},\min}(\varepsilon)
 \sim(\ln 2)\frac{(1+r^2)^2}{2\pi r^3}\,\varepsilon^{-2}.
 ```
 
-The fixed microscopic architecture costs parametrically more than the unrestricted critical $`\log D_{\min}=\Theta(1/\varepsilon)`$ law, while the two conservation models share the leading iid coefficient. The [finite invariant and longitudinal certificates](https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/1df2b5c9a490518fd4e5b3f4307d50bb139b0706/science/critical-spin-one-finite.md) exhibit a strict finite-size separation at four bath spins. This does not alter either original project's resource contract.
+The fixed microscopic architecture costs parametrically more than the unrestricted critical $`\log D_{\min}=\Theta(1/\varepsilon)`$ law, while the two conservation models share the leading iid coefficient. The [finite invariant and longitudinal certificates](https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/70614f50f76ec8cc1b582ce183bec683a7d3180f/science/critical-spin-one-finite.md) exhibit a strict finite-size separation at four bath spins. This does not alter either original project's resource contract.
 
 ## Construct the bath
 
