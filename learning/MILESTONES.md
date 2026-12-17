@@ -1,8 +1,8 @@
 # Thirty understanding milestones
 
-The first 12 milestones establish the physical model, what the resource theory promises, and why a finite-bath channel problem remains. The remaining 18 develop the new mechanism from one total-energy shell to a complete converse and matching construction. The final milestone synthesizes the arbitrary-gap laws and exact equal-gap case, with their limitations. The map is intrinsic to the project and is not a record of a reader's progress.
+The first 12 milestones establish the physical model, what the resource theory promises, and why a finite-bath channel problem remains. The remaining 18 develop the new mechanism from one total-energy shell to a complete converse and matching construction. The final milestone synthesizes the arbitrary-gap laws, exact equal-gap case and the critical independent-spin comparison, with their limitations. The map is intrinsic to the project and is not a record of a reader's progress.
 
-**Educational anchor:** [Lostaglio (2019), arXiv:1807.11549, v2](https://arxiv.org/abs/1807.11549). Section and equation labels below refer to that manuscript. The [bridge](ANCHOR_BRIDGE.md) identifies what the review teaches and what this project adds.
+**Educational anchor:** [Majidy et al. (2023), arXiv:2306.00054v2](https://arxiv.org/abs/2306.00054v2). Anchor sections below refer to that Perspective. The [bridge](ANCHOR_BRIDGE.md) identifies the connection to conserved charges and supplies optional supporting energy-only thermal-operation references to Lostaglio.
 
 ## Phase I — background and preliminaries
 
@@ -12,7 +12,7 @@ The first 12 milestones establish the physical model, what the resource theory p
 - **Understanding target:** Distinguish the unique system ground state from its labelled excited basis states; equal excitation energies do not mean the states are identical.
 - **Dependencies and story role:** None. Introduces the physical carriers of the target channel.
 - **Conceptual connection:** Multiple orthogonal excitation labels can all request one ground-system output; distinguishing states from distinct energy values is the start of the capacity problem.
-- **Source pointers:** [Model](../science/model.md); anchor I.C and II.A.
+- **Source pointers:** [Model](../science/model.md); anchor I and II.
 
 ### M02 — Gibbs weights
 
@@ -20,7 +20,7 @@ The first 12 milestones establish the physical model, what the resource theory p
 - **Understanding target:** Interpret Boltzmann factors, partition functions and the normalized Gibbs state; understand why energy shifts leave a normalized Gibbs state unchanged.
 - **Dependencies and story role:** M01. Connects the Hamiltonian to the thermal statistical law.
 - **Conceptual connection:** Relative excitation weights $`b_i=e^{-\beta\Delta_i}`$ determine both the thermal input mixture used in the converse and the required upward transitions.
-- **Source pointers:** [Model](../science/model.md); anchor I.C, Eq. (5), and II.A.
+- **Source pointers:** [Model](../science/model.md); anchor I and II.
 
 ### M03 — A bath counts microstates, not energies
 
@@ -28,7 +28,7 @@ The first 12 milestones establish the physical model, what the resource theory p
 - **Understanding target:** Explain bath multiplicity $`m(E)`$, the dimension $`D=\sum_E m(E)`$, and why two degenerate bath states provide two orthogonal slots of the same thermal weight.
 - **Dependencies and story role:** M01–M02. Introduces the finite resource.
 - **Conceptual connection:** Branching may require many states of one energy; counting only distinct energies would miss the cost.
-- **Source pointers:** [Model](../science/model.md); anchor II.A, Eq. (11) and Remark 7.
+- **Source pointers:** [Model](../science/model.md); anchor II, with optional Lostaglio II.A, Eq. (11) and Remark 7 in the bridge.
 
 ### M04 — Joint unitaries and reduced channels
 
@@ -36,7 +36,7 @@ The first 12 milestones establish the physical model, what the resource theory p
 - **Understanding target:** Distinguish a joint unitary from the reduced system channel resulting when a Gibbs bath is attached and discarded.
 - **Dependencies and story role:** M01–M03. Establishes the permitted microscopic control.
 - **Conceptual connection:** Orthogonality cannot be destroyed by a joint unitary; the bath must hold the information that is removed from the system.
-- **Source pointers:** [Model](../science/model.md); anchor I.C, Eq. (5).
+- **Source pointers:** [Model](../science/model.md); anchor I and II, with optional Lostaglio I.C in the bridge.
 
 ### M05 — Total-energy shells
 
@@ -44,7 +44,7 @@ The first 12 milestones establish the physical model, what the resource theory p
 - **Understanding target:** Read the commutation condition $`[U,H_S+H_B]=0`$ as preservation of each total-energy eigenspace, and identify resonant system-bath transitions.
 - **Dependencies and story role:** M01–M04. Connects reversibility to the energy restriction.
 - **Conceptual connection:** A system excitation of gap $`\Delta_i`$ can cool only into a ground-system state whose bath energy is larger by that gap.
-- **Source pointers:** [Model](../science/model.md); anchor I.C and II.A, Eqs. (12)–(14).
+- **Source pointers:** [Model](../science/model.md); anchor I, with optional Lostaglio II.A in the bridge.
 
 ### M06 — Thermal fixed points
 
@@ -52,7 +52,7 @@ The first 12 milestones establish the physical model, what the resource theory p
 - **Understanding target:** Explain how the joint Gibbs state is a function of total energy, why it is invariant under the joint unitary, and why discarding the bath returns the system Gibbs state.
 - **Dependencies and story role:** M02, M04–M05. Derives an operational constraint.
 - **Conceptual connection:** If cooling occurs for particular supplied excited inputs, reverse heating must compensate in equilibrium.
-- **Source pointers:** [Model](../science/model.md); anchor I.C and II.A, Theorem 1.
+- **Source pointers:** [Model](../science/model.md); anchor II, with optional Lostaglio II.A in the bridge.
 
 ### M07 — From populations to quantum states
 
@@ -60,7 +60,7 @@ The first 12 milestones establish the physical model, what the resource theory p
 - **Understanding target:** Distinguish populations, coherences and covariance under time translations; recognize that coherences within a degenerate energy space cannot be identified with nonzero energy-frequency modes.
 - **Dependencies and story role:** M01, M04–M06. Broadens the operational model from classical probability to quantum information.
 - **Conceptual connection:** A diagonal transition rule must be supplemented by the actual action on coherent inputs and references.
-- **Source pointers:** [Model](../science/model.md); anchor II.A, III.A.2 and III.B.1.
+- **Source pointers:** [Model](../science/model.md); anchor I and III, with optional Lostaglio III.A.2 in the bridge.
 
 ### M08 — A single excitation and its reverse
 
@@ -68,7 +68,7 @@ The first 12 milestones establish the physical model, what the resource theory p
 - **Understanding target:** Interpret the endpoint of the two-level Gibbs-stochastic matrix: excitation always goes to ground, and ground goes up with probability $`e^{-\beta\Delta}`$.
 - **Dependencies and story role:** M02, M06–M07. Introduces the simplest thermal target.
 - **Conceptual connection:** One excitation channel has one desired upward branch. The multilevel star shares the same ground state among multiple such branches.
-- **Source pointers:** [Model](../science/model.md); anchor III.B.2, Eq. (69).
+- **Source pointers:** [Model](../science/model.md); optional Lostaglio III.B.2, Eq. (69) in the bridge.
 
 ### M09 — The multilevel star channel
 
@@ -76,7 +76,7 @@ The first 12 milestones establish the physical model, what the resource theory p
 - **Understanding target:** Derive the required ground-input output probabilities, with $`q=\sum_i b_i`$ and remaining ground probability $`1-q`$; recognize that $`q\leq1`$ is a validity condition, not merely a bath-size assumption.
 - **Dependencies and story role:** M01–M02, M06–M08. Defines the central channel.
 - **Conceptual connection:** The multiple reverse branches are correlated by a single shared ground probability budget.
-- **Source pointers:** [Model](../science/model.md); anchor II.A and III.B.2.
+- **Source pointers:** [Model](../science/model.md); anchor II and the project channel definition.
 
 ### M10 — Error as a channel distance
 
@@ -84,7 +84,7 @@ The first 12 milestones establish the physical model, what the resource theory p
 - **Understanding target:** Understand trace distance on states, the supremum over input states including a reference in the half-diamond distance, and why a single distinguishable input witnesses a lower bound.
 - **Dependencies and story role:** M04, M07, M09. Defines the success criterion.
 - **Conceptual connection:** Population transfer may prove a necessary bound, but the constructive upper bound must control arbitrary coherent and reference-entangled inputs.
-- **Source pointers:** [Model](../science/model.md) and [construction](../science/construction.md); anchor II.A's discussion after Theorem 1 treats indistinguishability of populations.
+- **Source pointers:** [Model](../science/model.md) and [construction](../science/construction.md); the project model defines the reference-sensitive distance; optional Lostaglio II.A treats population distinguishability.
 
 ### M11 — A finite resource rather than an existence law
 
@@ -92,7 +92,7 @@ The first 12 milestones establish the physical model, what the resource theory p
 - **Understanding target:** Separate qualitative arbitrary-accuracy population realization from a quantitative finite-bath cost for one fixed channel; account for all Gibbs microstates, no uncharged nonthermal auxiliaries, catalysts, work source or postselection.
 - **Dependencies and story role:** M03–M06, M09–M10. States the resource accounting and the remaining gap in the background theory.
 - **Conceptual connection:** The standard large-bath construction of a population matrix cannot be used as a bath-size estimate or a reference-uniform quantum guarantee.
-- **Source pointers:** [Model](../science/model.md); anchor II.A, Theorem 1 and Remark 7.
+- **Source pointers:** [Model](../science/model.md); anchor II and optional Lostaglio II.A in the bridge.
 
 ### M12 — Synthesis: the complete finite-bath task
 
@@ -110,7 +110,7 @@ The first 12 milestones establish the physical model, what the resource theory p
 - **Understanding target:** Explain why an excited-state mixture with probabilities $`b_i/q`$, tensored with the Gibbs bath, gives each excited bath-system microstate of total energy $`E`$ the same probability $`e^{-\beta E}/(qZ_B)`$.
 - **Dependencies and story role:** M02, M05, M09–M12. Identifies the lower-bound witness.
 - **Conceptual connection:** Weight balancing turns an optimization over unitaries into a rank-counting problem.
-- **Source pointers:** [Forest converse](../science/forest-converse.md); anchor II.A, Eq. (12).
+- **Source pointers:** [Forest converse](../science/forest-converse.md); optional Lostaglio II.A, Eq. (12) in the bridge.
 
 ### M14 — One shell, finite capacity
 
@@ -240,10 +240,10 @@ The first 12 milestones establish the physical model, what the resource theory p
 - **Conceptual connection:** The same single-excitation benchmark has no competing labels; the branching cost, rather than arbitrary thermal bath design, causes the new scale.
 - **Source pointers:** [Equal-gap frontier](../science/equal-gap-frontier.md), [anchor bridge](ANCHOR_BRIDGE.md).
 
-### M30 — Synthesis: what the physical laws establish
+### M30 — Synthesis: what the physical laws establish, and why bath architecture matters
 
-- **Central question:** What is learned, and what is not, about finite reservoirs from the branching law?
-- **Understanding target:** Explain the mechanism of the shell-rank/forest converse and the word-bath upper bound, the origin of the crossover at $`\beta=s`$, the exact equal-gap frontier for $`D\geq k+1`$, and the restrictions of dimension accounting, target channel, fixed-parameter asymptotics and native control.
+- **Central question:** What is learned, and what is not, about finite reservoirs from the branching law when their microscopic architecture is optional or imposed?
+- **Understanding target:** Explain the mechanism of the shell-rank/forest converse and the word-bath upper bound, the origin of the crossover at $`\beta=s`$, the exact equal-gap frontier for $`D\geq k+1`$, and the restrictions of dimension accounting, target channel, fixed-parameter asymptotics and native control. For the matched critical spin-one example distinguish the arbitrary bath's $`\log D_{\min}=\Theta(1/\varepsilon)`$ from the independent-spin bath's $`\log D_{\min}=\Theta(1/\varepsilon^2)`$, and explain why additional conservation laws have equal leading iid cost but may differ at finite size.
 - **Dependencies and story role:** M13–M29, with M12. Integrates the complete background and innovation narratives.
-- **Conceptual connection:** The task is thermodynamically permitted in the arbitrarily accurate limit but exact finite implementation fails; cooling all labelled excitations with one channel has a branching cost absent from a single downward transition. The result does not determine the general unequal-gap finite-dimension minimax frontier, an engineering gate/time cost, or the resource demand of a different thermodynamic task.
-- **Source pointers:** [Model](../science/model.md), [forest converse](../science/forest-converse.md), [construction](../science/construction.md), [resource law](../science/resource-law.md), [equal-gap frontier](../science/equal-gap-frontier.md).
+- **Conceptual connection:** The task is thermodynamically permitted in the arbitrarily accurate limit but exact finite implementation fails; cooling all labelled excitations with one channel has a branching cost absent from a single downward transition. The result does not determine the general unequal-gap finite-dimension minimax frontier, an engineering gate/time cost, or the resource demand of a different thermodynamic task. A fixed binomial degeneracy profile cannot freely reproduce the word-bath architecture; noncommuting constraints affect the attainable unitary but are subleading in the matched critical example.
+- **Source pointers:** [Model](../science/model.md), [forest converse](../science/forest-converse.md), [construction](../science/construction.md), [resource law](../science/resource-law.md), [equal-gap frontier](../science/equal-gap-frontier.md), [independent spin-bath comparison](../science/iid-spin-bath.md), anchor III and Appendix A.

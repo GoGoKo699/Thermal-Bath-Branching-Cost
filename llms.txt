@@ -16,6 +16,7 @@ The authoritative model is one independent finite Gibbs bath, a deterministic en
 - [How to realize the channel](science/construction.md): word bath, resonant permutation and half-diamond error with reference.
 - [Scaling and critical temperature](science/resource-law.md): Kraft equality and matching general-gap dimension law.
 - [Exact equal-gap optimum](science/equal-gap-frontier.md): finite partial-sector construction and examples.
+- [Fixed independent spin bath](science/iid-spin-bath.md): the same critical spin-one star target, fixed iid unit-gap bath, two conservation laws with identical leading 1/sqrt(n) half-diamond error, and exp(Theta(1/epsilon^2)) dimension cost; the arbitrary-spectrum law above remains exp(Theta(1/epsilon)). The detailed invariant proof belongs to [Noncommuting Charge Cooling](https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/70614f50f76ec8cc1b582ce183bec683a7d3180f/science/critical-spin-one.md).
 
 ## Study and reproduce
 

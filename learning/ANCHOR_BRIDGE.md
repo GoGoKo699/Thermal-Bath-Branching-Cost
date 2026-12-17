@@ -1,6 +1,21 @@
-# From thermal operations to finite-bath branching
+# From conserved charges to finite-bath branching
 
 ## Educational anchor
+
+Shayan Majidy, William F. Braasch Jr., Aleksander Lasek, Twesh Upadhyaya, Amir Kalev and Nicole Yunger Halpern, *Noncommuting conserved charges in quantum thermodynamics and beyond*, Nature Reviews Physics **5**, 689–698 (2023), [doi:10.1038/s42254-023-00641-9](https://doi.org/10.1038/s42254-023-00641-9). The accessible [arXiv:2306.00054v2](https://arxiv.org/abs/2306.00054v2) manuscript supplies the section labels below.
+
+| Perspective section | Foundation | Connection to this project |
+| --- | --- | --- |
+| I, Introduction | Additive charges globally conserved while small system and environment exchange them; example of three spin components. | Understand the one-charge model and why conserving all spin components restricts the admissible unitary further. |
+| II, Early work | Equilibrium states from expectation constraints, and the resource-theory viewpoint when charges need not commute. | Distinguish a supplied finite Gibbs state from the set of allowed conserving controls; read the star target as a fixed channel, not a general equilibration claim. |
+| III, New physics | Effects of noncommuting conservation laws. | Motivate the comparison of one versus three conserved spin components for a matched critical channel. |
+| Appendix A, Schur's lemma | Non-Abelian symmetry and representation decomposition constrain invariant operators. | The fixed-spin companion constructs exchanges in multiplicity spaces, common to every magnetic weight of a total-spin irrep. |
+
+This common anchor provides the conserved-charge framework for both sister projects. The specific star-channel constraint, finite rank/forest converse, iid binomial calculation and complete-channel estimates are derived in the projects, not asserted by the Perspective. Its generalized equilibrium discussion does not change the stated bath here: for the fixed iid comparison only the longitudinal Gibbs multiplier is nonzero.
+
+## Supporting technical reading: thermal operations
+
+For readers who want the usual energy-only thermal-operation formalism in greater detail, the following is optional technical background, not a second educational anchor.
 
 Matteo Lostaglio, *An introductory review of the resource theory approach to thermodynamics*, Reports on Progress in Physics **82**, 114001 (2019), [doi:10.1088/1361-6633/ab46e5](https://doi.org/10.1088/1361-6633/ab46e5). The accessible [arXiv:1807.11549](https://arxiv.org/abs/1807.11549) manuscript is v2, dated 7 October 2019; its [PDF](https://arxiv.org/pdf/1807.11549) supplies the section numbers below. The published article is dated 22 October 2019.
 
@@ -16,7 +31,7 @@ The review's population characterization is an arbitrary-accuracy statement, and
 
 ## Translate the notation
 
-| Review notation | Project notation and meaning |
+| Supporting review notation | Project notation and meaning |
 | --- | --- |
 | $`H_S`$ and $`H_B`$ | System and bath Hamiltonians, with the unique system ground energy fixed to zero. |
 | $`\gamma_B=e^{-\beta H_B}/Z_B`$ | The initial state of one finite bath; $`D=\dim\mathcal H_B`$ counts every orthogonal bath basis state, including degeneracies. |
@@ -51,5 +66,9 @@ The result is a finite-dimensional resource law, not a statement that arbitrary 
 Let the system have a unique ground state and two labelled excited states of the same positive gap $`\Delta`$. Use a bath with three basis states: one at zero energy and two at $`\Delta`$. Choose $`\beta\Delta=\log 2`$. The bath's Gibbs probabilities are $`1/2,1/4,1/4`$. Swap each excited system label with its own bath state at energy $`\Delta`$ when the bath starts at energy zero; swap the inverse pairs too. At the highest bath energy no successor exists, so an excited input fails to cool with probability $`1/2`$. Ground input has upward probabilities $`1/4`$ for each label, rather than the target $`1/2`$ for each.
 
 A second full branching layer yields four more basis states, hence dimension seven. Each of its three bath layers has the same total Gibbs mass at this critical inverse temperature, so the highest-layer failure is $`1/3`$. A full tree of height $`L`$ yields $`1/(L+1)`$ error with $`2^{L+1}-1`$ bath states. The example shows why increasing energy range alone is not enough: a growing number of orthogonal slots must coexist at each higher layer. The exact frontier extends this example to every allowed dimension, including partially filled final shells; the scientific proof, rather than the example, establishes optimality.
+
+## Fifth step: distinguish a designed bath from a fixed spin bath
+
+At gaps one and two and $`r+r^2=1`$, the [iid spin-bath specialization](../science/iid-spin-bath.md) retains the same target and temperature but fixes the bath spectrum and count. The arbitrary-bath theorem gives a dimension logarithm of order inverse error; with $`n`$ independent spin halves the shell profile is binomial, and the critical rank deficit instead scales as inverse square root of the spin count. The bath dimension is $`2^n`$ and its logarithm now scales as inverse squared error. The companion's invariant multiplicity-space construction achieves the same leading term as longitudinal-only conservation. This is a consequence of the particular critical branching target, not a general permission to ignore noncommuting charges.
 
 Continue with the [30-milestone map](MILESTONES.md).
