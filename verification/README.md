@@ -55,3 +55,13 @@ finite-dimensional error need not equal the universal weighted-input lower
 bound. The suite does not test additional uncharged catalysts, work sources,
 approximate energy conservation, or peak bath occupancy in a sequential
 refresh model.
+
+## Fixed independent spin-half reservoir
+
+The local scalar check for the [critical spin-one comparison](../science/iid-spin-bath.md) needs only the Python standard library:
+
+```sh
+python verification/verify_iid_spin_branching.py
+```
+
+It reproduces the rank deficit at two, three and four spins, the highest-excitation bound at three spins, the strict analytical invariant four-spin lower bound, the telescoping rank identity for both the binomial and effective multiplicity profiles, and their common asymptotic coefficient on selected finite sizes. It is not a whole-channel optimization or a proof of the asymptotic limit. The companion project [finite certificates](https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/1df2b5c9a490518fd4e5b3f4307d50bb139b0706/science/critical-spin-one-finite.md) supply the explicit conserving unitaries, their exact or interval-certified complete-channel guarantees, and both gap-one coherence transfers. The [analytical proof](https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/1df2b5c9a490518fd4e5b3f4307d50bb139b0706/science/critical-spin-one.md) establishes matched asymptotics for all-component and longitudinal conservation. The exact finite four-spin all-component optimum remains open.

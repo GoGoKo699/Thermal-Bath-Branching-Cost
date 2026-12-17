@@ -17,5 +17,6 @@ At the positive critical inverse temperature $`\beta=s`$, instead $`\log D_{\min
 3. [Word-bath construction](construction.md): the resonant swaps and exact error including reference-entangled inputs.
 4. [Dimension and critical law](resource-law.md): matching general-gap orders derived from the boundary probabilities of finite branching trees.
 5. [Exact equal-gap frontier](equal-gap-frontier.md): balanced partial-sector swap, closed-form optimum and critical example.
+6. [Fixed independent spin bath](iid-spin-bath.md): critical spin-one star channel, binomial rank deficit, matched leading error for longitudinal and all-component conservation, and the distinct dimension law for a prescribed bath architecture.
 
 See [related work](../references/RELATED_WORK.md) for established qubit finite-bath bounds, thermal-operation bath restrictions and the distinction of the multilevel result from those antecedents. See [verification](../verification/README.md) for the finite, reproducible checks and their scope. The analytical proofs establish the arbitrary-spectrum and arbitrary-reference claims; finite checks do not substitute for those proofs.
