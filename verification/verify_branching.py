@@ -275,8 +275,8 @@ def word_bath(gaps, basis, cutoff):
     words = [()]
     energies = [zero]
     index = {(): 0}
-    # Generate all allowed words by appending one letter; the set is also
-    # closed under removing the first letter, as every gap is positive.
+    # Generate all allowed words by appending one letter; the set is
+    # closed under removing the final letter, as every gap is positive.
     for word, E in zip(words, energies):
         for i, g in enumerate(gaps):
             child, F = word + (i,), add(E, g)
@@ -354,7 +354,7 @@ def verify_word_baths():
             boundary_energies = []
             for j, word in enumerate(words):
                 for i in range(k):
-                    child = (i,) + word
+                    child = word + (i,)
                     if child in idx:
                         dst = idx[child]
                         a = (i + 1) * D + j
