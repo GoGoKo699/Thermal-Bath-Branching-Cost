@@ -69,16 +69,16 @@ Coherences between two successful labels vanish because their child words differ
 The output difference for each word is therefore a positive block in the excited sector and a negative block in the ground sector, with equal trace magnitudes. Averaging over words preserves these signs and orthogonal supports. Its half trace norm is exactly
 
 ```math
-\sum_i p_i\operatorname{Tr}(\rho_{ii}).
+\sum_i p_i\mathrm{Tr}(\rho_{ii}).
 ```
 
-The ground input block contributes half trace norm $`\operatorname{Tr}(\rho_{00})\sum_i b_i p_i`$. Ground–excited input cross terms vanish as shown above. Taking the triangle inequality on the two blocks and using $`q\le1`$ gives the uniform trace-distance bound
+The ground input block contributes half trace norm $`\mathrm{Tr}(\rho_{00})\sum_i b_i p_i`$. Ground–excited input cross terms vanish as shown above. Taking the triangle inequality on the two blocks and using $`q\le1`$ gives the uniform trace-distance bound
 
 ```math
 \begin{aligned}
-\tfrac12\|[(\mathcal{T}-\Phi)\otimes\operatorname{id}_R](\rho_{SR})\|_1
-&\le \sum_i p_i\operatorname{Tr}(\rho_{ii})
-+\left(\sum_i b_i p_i\right)\operatorname{Tr}(\rho_{00})\\
+\tfrac12\|[(\mathcal{T}-\Phi)\otimes\mathrm{id}_R](\rho_{SR})\|_1
+&\le \sum_i p_i\mathrm{Tr}(\rho_{ii})
++\left(\sum_i b_i p_i\right)\mathrm{Tr}(\rho_{00})\\
 &\le \max_i p_i.
 \end{aligned}
 ```

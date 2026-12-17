@@ -35,7 +35,7 @@ For every $`j\lt L`$, the joint excited sector with bath level $`j`$ has dimensi
 On the top partially filled sector, the excited space $`\mathcal{E}\otimes\mathcal{B}_L`$ has dimension $`k m_L=k^{L+1}`$, but the ground space at bath level $`L+1`$ has only dimension $`h`$. A permutation choosing $`h`$ individual incoming basis states might favor specific excitation labels. Instead, take a rank-$`h`$ projection $`P`$ on $`\mathcal{E}\otimes\mathcal{B}_L`$ satisfying
 
 ```math
-\operatorname{Tr}_{\mathcal{B}_L}P=\frac hk I_{\mathcal E}.
+\mathrm{Tr}_{\mathcal{B}_L}P=\frac hk I_{\mathcal E}.
 ```
 
 Such a projection exists for any $`h`$ in the above range. Since $`m_L\ge k`$, choose an orthonormal basis of $`k m_L`$ maximally entangled vectors with uniform reduced density on the $`k`$-dimensional excitation sector. For example, using labels $`j=0,\ldots,k-1`$ and $`\omega=e^{2\pi i/k}`$, the basis is
@@ -53,7 +53,7 @@ Swap the range of $`P`$ with the $`h`$-dimensional ground sector at bath level $
 
 ## Failure probability is uniform, even on coherent excitation inputs
 
-Define the failure effect $`F`$ on the entire excitation sector so that an excited state $`\sigma`$ fails to cool with probability $`\operatorname{Tr}(F\sigma)`$. The full lower swaps contribute no failure. On bath level $`L`$, the complement $`Q`$ stays excited; since $`\operatorname{Tr}_{\mathcal{B}_L}Q=(m_L-h/k)I_{\mathcal E}`$, its contribution to the failure effect is a scalar. If the extra level exists, all excited inputs there remain excited and contribute its full Gibbs mass. Thus
+Define the failure effect $`F`$ on the entire excitation sector so that an excited state $`\sigma`$ fails to cool with probability $`\mathrm{Tr}(F\sigma)`$. The full lower swaps contribute no failure. On bath level $`L`$, the complement $`Q`$ stays excited; since $`\mathrm{Tr}_{\mathcal{B}_L}Q=(m_L-h/k)I_{\mathcal E}`$, its contribution to the failure effect is a scalar. If the extra level exists, all excited inputs there remain excited and contribute its full Gibbs mass. Thus
 
 ```math
 F=\frac{b^L(k^L-h/k)+h b^{L+1}}{W_D}\,I_{\mathcal E}
@@ -67,12 +67,12 @@ For ground input, lower reverse swaps and the balanced partial reverse swap popu
 
 We also check cross-sector input coherences. On any common initial bath level $`j\ge1`$, ground input sends the bath down to level $`j-1`$, while excited input sends it up to level $`j+1`$ upon successful cooling or keeps it at level $`j`$ upon failure. This holds for the balanced partial swap as well: those branches belong to the indicated energy eigenspaces. For initial bath level zero, ground input stays at zero while every excitation is fully swapped to level one, because $`L\ge1`$. Bath levels are orthogonal; tracing them out eliminates all ground–excited input cross terms. This is why the exact construction is stated for $`D\ge k+1`$.
 
-For an arbitrary reference-entangled positive input excited block $`\sigma_{\mathcal E R}`$, the residual excited output is a completely positive, trace-nonincreasing map on that block; its trace is $`f_D\operatorname{Tr}\sigma_{\mathcal E R}`$. There are no output ground–excited coherences: successful and failed pieces of each incoming excited bath sector emerge at distinct bath levels. The ground-output reference operator is the initial reference marginal minus the reference marginal of the residual excited output, by trace preservation with the reference untouched. Consequently, relative to the ideal target, the output difference is a positive excited block and its negative ground-sector marginal. Its half trace norm is exactly $`f_D\operatorname{Tr}\sigma_{\mathcal E R}`$. On the ground input block, the analogous contribution is $`q f_D\operatorname{Tr}\rho_{00}`$. The cross sectors vanish, so the triangle inequality yields
+For an arbitrary reference-entangled positive input excited block $`\sigma_{\mathcal E R}`$, the residual excited output is a completely positive, trace-nonincreasing map on that block; its trace is $`f_D\mathrm{Tr}\sigma_{\mathcal E R}`$. There are no output ground–excited coherences: successful and failed pieces of each incoming excited bath sector emerge at distinct bath levels. The ground-output reference operator is the initial reference marginal minus the reference marginal of the residual excited output, by trace preservation with the reference untouched. Consequently, relative to the ideal target, the output difference is a positive excited block and its negative ground-sector marginal. Its half trace norm is exactly $`f_D\mathrm{Tr}\sigma_{\mathcal E R}`$. On the ground input block, the analogous contribution is $`q f_D\mathrm{Tr}\rho_{00}`$. The cross sectors vanish, so the triangle inequality yields
 
 ```math
-\tfrac12\|[(\mathcal T-\Phi)\otimes\operatorname{id}_R](\rho_{SR})\|_1
-\le f_D\operatorname{Tr}\sigma_{\mathcal E R}
-+q f_D\operatorname{Tr}\rho_{00}\le f_D.
+\tfrac12\|[(\mathcal T-\Phi)\otimes\mathrm{id}_R](\rho_{SR})\|_1
+\le f_D\mathrm{Tr}\sigma_{\mathcal E R}
++q f_D\mathrm{Tr}\rho_{00}\le f_D.
 ```
 
 An excited input attains $`f_D`$ exactly. Hence the half-diamond guarantee equals the arbitrary-bath lower bound, proving the exact optimum.

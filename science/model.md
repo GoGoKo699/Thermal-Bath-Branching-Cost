@@ -28,7 +28,7 @@ The **star cooling channel** is
 
 ```math
 \begin{aligned}
-\Phi(X)={}&\operatorname{Tr}(\Pi_{\rm exc}X)|0\rangle\langle0|\\
+\Phi(X)={}&\mathrm{Tr}(\Pi_{\rm exc}X)|0\rangle\langle0|\\
 &+\langle0|X|0\rangle\left[(1-q)|0\rangle\langle0|+
 \sum_i b_i|i\rangle\langle i|\right].
 \end{aligned}
@@ -41,14 +41,14 @@ This is a completely positive trace-preserving map: it measures ground versus ex
 Choose an arbitrary finite-dimensional bath $`B`$ with dimension at most $`D`$ and Hermitian Hamiltonian $`H_B`$. Bath degeneracies count in the dimension. Its initially independent state is exactly
 
 ```math
-\gamma_B=\frac{e^{-\beta H_B}}{Z_B},\qquad Z_B=\operatorname{Tr}e^{-\beta H_B}.
+\gamma_B=\frac{e^{-\beta H_B}}{Z_B},\qquad Z_B=\mathrm{Tr}e^{-\beta H_B}.
 ```
 
 A single deterministic unitary $`U`$ on system and bath conserves total energy exactly. The bath is then discarded:
 
 ```math
 [U,H_S\otimes I_B+I_S\otimes H_B]=0,\qquad
-\mathcal{T}(X)=\operatorname{Tr}_B[U(X\otimes\gamma_B)U^\dagger].
+\mathcal{T}(X)=\mathrm{Tr}_B[U(X\otimes\gamma_B)U^\dagger].
 ```
 
 Every bath eigenvector is charged, including unused modes and degeneracies. All bath spectra and degeneracies are allowed; there is no imposed bath-energy-span or interaction-time cap. Arbitrary sector-resolved coherent control is supplied. There is no work battery, nonthermal ancillary state, catalyst, postselection, measurement feedback, free bath refresh or externally supplied randomization. Several fresh independent Gibbs baths can be grouped into one Gibbs bath with additive Hamiltonian and product Hilbert-space dimension if their total dimension is charged. We do not identify that dimension with peak simultaneously active workspace.
