@@ -247,3 +247,9 @@ The first 12 milestones establish the physical model, what the resource theory p
 - **Dependencies and story role:** M13–M29, with M12. Integrates the complete background and innovation narratives.
 - **Conceptual connection:** The task is thermodynamically permitted in the arbitrarily accurate limit but exact finite implementation fails; cooling all labelled excitations with one channel has a branching cost absent from a single downward transition. The result does not determine the general unequal-gap finite-dimension minimax frontier, an engineering gate/time cost, or the resource demand of a different thermodynamic task. A fixed binomial degeneracy profile cannot freely reproduce the word-bath architecture; noncommuting constraints affect the attainable unitary but are subleading in the matched critical example.
 - **Source pointers:** [Model](../science/model.md), [forest converse](../science/forest-converse.md), [construction](../science/construction.md), [resource law](../science/resource-law.md), [equal-gap frontier](../science/equal-gap-frontier.md), [independent spin-bath comparison](../science/iid-spin-bath.md), anchor III and Appendix A.
+
+## Apply the final milestone
+
+**Compare two critical baths.** For b = (r,r²) with r = (√5−1)/2, calculate the exponent saved by pruning a complete binary tree. Since r+r² = 1, the saving per level is ln 2 + (r+2r²) ln r > 0. Check why the probability of missing each child, including the rarer second label, enters the channel error.
+
+[Full derivation](../science/extension.md) · [Overview](../README.md)

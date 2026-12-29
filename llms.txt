@@ -26,3 +26,10 @@ The authoritative model is one independent finite Gibbs bath, a deterministic en
 - [Verification commands and boundaries](verification/README.md)
 - [Closest work and attribution](references/RELATED_WORK.md)
 - [Bibliography](references/references.bib)
+
+## The exact critical exponent for unequal gaps
+
+At criticality, [a word bath with two cutoffs](science/extension.md) attains the exact leading cost ln D_min(ε) ∼ H(b)/ε, where H(b) is the entropy in nats of the excitation weights. A depth limit balances the different labels, while an information limit removes words that would make the bath unnecessarily large.
+- Derivation and limits — science/extension.md
+- Worked exercise — learning/MILESTONES.md
+- Numerical checks — verification/check_extension.py

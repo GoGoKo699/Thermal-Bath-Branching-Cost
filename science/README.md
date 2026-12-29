@@ -20,3 +20,7 @@ At the positive critical inverse temperature $`\beta=s`$, instead $`\log D_{\min
 6. [Fixed independent spin bath](iid-spin-bath.md): critical spin-one star channel, binomial rank deficit, matched leading error for longitudinal and all-component conservation, and the distinct dimension law for a prescribed bath architecture.
 
 See [related work](../references/RELATED_WORK.md) for established qubit finite-bath bounds, thermal-operation bath restrictions and the distinction of the multilevel result from those antecedents. See [verification](../verification/README.md) for the finite, reproducible checks and their scope. The analytical proofs establish the arbitrary-spectrum and arbitrary-reference claims; finite checks do not substitute for those proofs.
+
+## The exact critical exponent for unequal gaps
+
+At criticality, [a word bath with two cutoffs](extension.md) attains the exact leading cost ln D_min(ε) ∼ H(b)/ε, where H(b) is the entropy in nats of the excitation weights. A depth limit balances the different labels, while an information limit removes words that would make the bath unnecessarily large.
