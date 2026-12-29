@@ -121,3 +121,7 @@ In contrast, for one excited state the matching structures are chains rather tha
 The rank/forest converse gives this same weighted-input lower bound, and the word-bath construction attains it when its first excited bath level is present. Thus fixed positive inverse temperature requires only $`\Theta(\ln(1/\varepsilon))`$ bath dimension in the qubit case. At $`\beta=0`$, the corresponding one-transition ladder gives $`\varepsilon_D=1/D`$. These single-transition population obstructions and ladder ideas are established antecedents; see [related work](../references/RELATED_WORK.md). The new regime is the spectral branching dependence for multiple simultaneous excitation directions, including the critical scaling and the [exact equal-gap channel law](equal-gap-frontier.md).
 
 Here the bath resource is Hilbert-space dimension, not the number of independently prepared qubits in a specified local Hamiltonian architecture. We have not charged native implementation gates, spatial locality, control time, bath-state preparation time, catalysis or approximate energy conservation. The lower bound covers arbitrary controls within the declared one-use thermal-operation model, and the upper construction may use a highly structured bath Hamiltonian and nonlocal swaps.
+
+## Unequal gaps at criticality
+
+The [pruned tree construction](extension.md) matches the entropy converse in the leading exponential rate. The bounds above continue to apply at finite error.

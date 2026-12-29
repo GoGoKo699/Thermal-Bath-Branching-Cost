@@ -2,6 +2,12 @@
 
 **How large must a finite thermal reservoir be to cool an entire multilevel excited subspace with one energy-conserving device?** A reservoir must accommodate every distinguishable excitation while obeying exact energy conservation. The optimal microscopic dimension cost changes from polynomial to exponential in inverse accuracy at a positive critical temperature.
 
+## The exact critical exponent for unequal gaps
+
+At criticality, [a word bath with two cutoffs](science/extension.md) attains the exact leading cost ln D_min(ε) ∼ H(b)/ε, where H(b) is the entropy in nats of the excitation weights. A depth limit balances the different labels, while an information limit removes words that would make the bath unnecessarily large.
+
+[Worked exercise](learning/MILESTONES.md) · [Finite check](verification/check_extension.py)
+
 ## Main results
 
 Consider a system with one ground level and a fixed set of $`k\geq 2`$ excited levels of positive energy gaps $`\Delta_i`$ (including degeneracies). Take a finite, initially independent bath in its Gibbs state at inverse temperature $`\beta`$, one energy-preserving joint unitary, and discard the bath. The target channel sends the whole excited subspace to the ground state and redistributes a ground input with excitation probabilities $`b_i=e^{-\beta\Delta_i}`$. It destroys ground–excited and excited-sector coherence. The target exists when $`q=\sum_i b_i\leq1`$.
