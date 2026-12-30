@@ -33,3 +33,9 @@ At criticality, [a word bath with two cutoffs](science/extension.md) attains the
 - Derivation and limits — science/extension.md
 - Worked exercise — learning/MILESTONES.md
 - Numerical checks — verification/check_extension.py
+
+## Approaching the critical temperature during cooling
+
+[Result, assumptions and limitations](science/critical-window.md) · [Worked question](learning/README.md) · [Finite check](verification/check_critical_window.py)
+
+Take a depth-limited tree before trimming unlikely words. Increase the inverse temperature just enough to lose one unit of excitation weight per inverse accuracy. Which layer first meets the error target? The geometric mass changes the answer from one to about 0.693 in scaled depth.

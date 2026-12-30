@@ -68,6 +68,10 @@ Each swap commutes with total energy. The [construction](science/construction.md
 
 The setting supplies arbitrary energy-conserving control but charges the whole finite Gibbs bath. Free work batteries, nonthermal ancillas, catalysts, postselection and uncharged fresh baths are not included. No gate-count or time advantage is established.
 
+## Approaching the critical temperature during cooling
+
+At unequal gaps, if the missing total excitation weight is asymptotic to $`\lambda\varepsilon`$, the critical coefficient of $`1/\varepsilon`$ in the log bath dimension is multiplied by $`\ln(1+\lambda)/\lambda`$. This quantifies how much a small temperature offset saves. [Proof and example](science/critical-window.md)
+
 ## Read the science
 
 - [Scientific overview](science/README.md): connected argument and result map.
