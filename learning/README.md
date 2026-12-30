@@ -14,3 +14,9 @@ For a direct scientific route:
 - [Fixed independent spin-bath comparison](../science/iid-spin-bath.md)
 
 The anchor teaches the general framework. The finite-bath bounds and constructive proofs are supplied by the scientific account, not by the review.
+
+## Approaching the critical temperature during cooling
+
+Take a depth-limited tree before trimming unlikely words. Increase the inverse temperature just enough to lose one unit of excitation weight per inverse accuracy. Which layer first meets the error target? The geometric mass changes the answer from one to about 0.693 in scaled depth.
+
+[Work through the argument](../science/critical-window.md) · [Check a finite case](../verification/check_critical_window.py)
