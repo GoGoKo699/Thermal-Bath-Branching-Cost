@@ -65,3 +65,7 @@ We measure error on the entire channel, not merely a prescribed population input
 Let $`D_{\min}(\varepsilon)`$ be the least bath dimension for which an admissible device achieves error at most $`\varepsilon`$. One can take the infimum defining $`\varepsilon_D`$ over the displayed finite-bath model; all lower bounds hold for every admissible device, and the upper bounds construct explicit admissible devices. For the difference of channels, the half-diamond norm is the maximum trace distance between their outputs on an arbitrary joint input state of $`S`$ and a reference with dimension at most that of $`S`$. The reference is untouched; no classical flags or conditioning of trials are allowed. The exact equal-gap frontier is attained in the stated dimension regime. All asymptotic conclusions fix the excitation gaps, $`k`$ and the temperature before taking the accuracy to zero.
 
 The [converse](forest-converse.md) first tests one particular excited input to establish a lower bound that applies to every channel. The [construction](construction.md) then proves its error for all inputs, including reference-entangled ones. This distinction is essential: a weighted population bound alone is not a minimax channel guarantee.
+
+## How to divide a bath among different gaps
+
+At criticality with rationally independent gaps and one species of thermal spins per gap, the optimal leading cooling error is set by a vector of thermal fluctuations. The result specifies how many spins of each species to supply. See the [derivation and assumptions](resonant-species.md).

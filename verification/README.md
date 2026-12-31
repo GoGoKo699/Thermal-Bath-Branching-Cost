@@ -69,3 +69,26 @@ It reproduces the rank deficit at two, three and four spins, the highest-excitat
 ## The exact critical exponent for unequal gaps
 
 From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.
+
+## resonant-species
+
+[Proof](../science/resonant-species.md) · [Script](check_resonant_species.py)
+
+Independent binomial counts with critical weights one third and two thirds. Their gap logarithms are rationally independent by unique factorization. Form both full shifted count arrays at n=1200, including the outer boundary. Sum positive entries after subtraction. Compare four fractions to the projected normal coefficient. The 0.003 absolute band on the scaled deficit allows integer allocation and finite binomial effects of several inverse sizes. It is a diagnostic threshold, not a proved remainder.
+
+Run with Python 3.11 or later and NumPy at the repository root, keeping assertions enabled.
+
+```bash
+python3 verification/check_resonant_species.py
+```
+
+Expected output follows.
+
+```text
+fraction 0.25 scaled deficit 0.87755968 limit 0.87762824
+fraction 0.5 scaled deficit 0.88191669 limit 0.88209457
+fraction 0.361302 scaled deficit 0.84999971 limit 0.84999759
+fraction 0.75 scaled deficit 1.14094825 limit 1.14222483
+```
+
+Checks the shell deficit and the optimum fraction on two species. The full channel argument additionally uses input dephasing and the uniform column bound.
