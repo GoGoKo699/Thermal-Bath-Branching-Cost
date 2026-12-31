@@ -20,3 +20,9 @@ The anchor teaches the general framework. The finite-bath bounds and constructiv
 Take a depth-limited tree before trimming unlikely words. Increase the inverse temperature just enough to lose one unit of excitation weight per inverse accuracy. Which layer first meets the error target? The geometric mass changes the answer from one to about 0.693 in scaled depth.
 
 [Work through the argument](../science/critical-window.md) · [Check a finite case](../verification/check_critical_window.py)
+
+## How to divide a bath among different gaps
+
+Draw the count lattice for two species. Why are states of equal total excitation number no longer interchangeable? Vary the allocation and compare the two directional variances.
+
+[Starting result](../science/model.md) · [Solution](../science/resonant-species.md) · [Finite example](../verification/check_resonant_species.py)

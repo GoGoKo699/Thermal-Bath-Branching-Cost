@@ -39,3 +39,8 @@ At criticality, [a word bath with two cutoffs](science/extension.md) attains the
 [Result, assumptions and limitations](science/critical-window.md) · [Worked question](learning/README.md) · [Finite check](verification/check_critical_window.py)
 
 Take a depth-limited tree before trimming unlikely words. Increase the inverse temperature just enough to lose one unit of excitation weight per inverse accuracy. Which layer first meets the error target? The geometric mass changes the answer from one to about 0.693 in scaled depth.
+
+## How to divide a bath among different gaps
+
+- [Argument and assumptions](science/resonant-species.md) — At criticality with rationally independent gaps and one species of thermal spins per gap, the optimal leading cooling error is set by a vector of thermal fluctuations. The result specifies how many spins of each species to supply.
+- [Finite example](verification/check_resonant_species.py) — Checks the shell deficit and the optimum fraction on two species. The full channel argument additionally uses input dephasing and the uniform column bound.

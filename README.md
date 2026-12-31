@@ -89,6 +89,12 @@ At unequal gaps, if the missing total excitation weight is asymptotic to $`\lamb
 - [Reading guide](llms.txt): routes by scientific question.
 - [Verification](verification/README.md): commands, finite tests and their limits. The analytical proofs establish the uniform claims.
 
+## How to divide a bath among different gaps
+
+At criticality with rationally independent gaps and one species of thermal spins per gap, the optimal leading cooling error is set by a vector of thermal fluctuations. The result specifies how many spins of each species to supply.
+
+[Proof and scope](science/resonant-species.md) · [Reproduce the calculation](verification/README.md#resonant-species)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

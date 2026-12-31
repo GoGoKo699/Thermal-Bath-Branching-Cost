@@ -24,3 +24,7 @@ See [related work](../references/RELATED_WORK.md) for established qubit finite-b
 ## The exact critical exponent for unequal gaps
 
 At criticality, [a word bath with two cutoffs](extension.md) attains the exact leading cost ln D_min(ε) ∼ H(b)/ε, where H(b) is the entropy in nats of the excitation weights. A depth limit balances the different labels, while an information limit removes words that would make the bath unnecessarily large.
+
+## How to divide a bath among different gaps
+
+At criticality with rationally independent gaps and one species of thermal spins per gap, the optimal leading cooling error is set by a vector of thermal fluctuations. The result specifies how many spins of each species to supply. [Proof](resonant-species.md) · [Calculation](../verification/check_resonant_species.py)
